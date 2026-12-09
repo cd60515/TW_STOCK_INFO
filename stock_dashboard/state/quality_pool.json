@@ -5,7 +5,7 @@
   "add_period": "近四季",
   "add_rank": 82,
   "added": "2026-11-05",
-  "eps": 18.71,
+  "eps": 18.77,
   "expires": "2027-11-05",
   "in_rank": true,
   "name": "鮮活果汁-KY",
@@ -31,12 +31,12 @@
   "add_period": "近四季",
   "add_rank": 50,
   "added": "2026-11-05",
-  "eps": 24.47,
+  "eps": 23.74,
   "expires": "2027-11-05",
   "in_rank": true,
   "name": "儒鴻",
   "period": "近四季",
-  "rank": 53
+  "rank": 54
  },
  "1477": {
   "add_close": 214.5,
@@ -44,7 +44,7 @@
   "add_period": "近四季",
   "add_rank": 88,
   "added": "2026-11-05",
-  "eps": 15.15,
+  "eps": 14.93,
   "expires": "2027-11-05",
   "in_rank": true,
   "name": "聚陽",
@@ -57,12 +57,12 @@
   "add_period": "近四季",
   "add_rank": 85,
   "added": "2026-11-05",
-  "eps": 15.31,
+  "eps": 14.81,
   "expires": "2027-11-05",
   "in_rank": true,
   "name": "華城",
   "period": "近四季",
-  "rank": 94
+  "rank": 96
  },
  "1590": {
   "add_close": 1050.0,
@@ -70,7 +70,7 @@
   "add_period": "近四季",
   "add_rank": 22,
   "added": "2026-11-05",
-  "eps": 55.78,
+  "eps": 55.32,
   "expires": "2027-11-05",
   "in_rank": true,
   "name": "亞德客-KY",
@@ -96,7 +96,7 @@
   "add_period": "近四季",
   "add_rank": 2,
   "added": "2026-11-05",
-  "eps": 270.68,
+  "eps": 264.27,
   "expires": "2027-11-05",
   "in_rank": true,
   "name": "川湖",
@@ -109,12 +109,12 @@
   "add_period": "近四季",
   "add_rank": 93,
   "added": "2026-11-05",
-  "eps": 15.65,
+  "eps": 15.94,
   "expires": "2027-11-05",
   "in_rank": true,
   "name": "世紀能源",
   "period": "近四季",
-  "rank": 91
+  "rank": 88
  },
  "2207": {
   "add_close": 537.0,
@@ -122,12 +122,12 @@
   "add_period": "近四季",
   "add_rank": 30,
   "added": "2026-11-05",
-  "eps": 40.93,
+  "eps": 40.54,
   "expires": "2027-11-05",
   "in_rank": true,
   "name": "和泰車",
   "period": "近四季",
-  "rank": 31
+  "rank": 32
  },
  "2247": {
   "add_close": 218.0,
@@ -148,12 +148,12 @@
   "add_period": "近四季",
   "add_rank": 39,
   "added": "2026-11-05",
-  "eps": 33.3,
+  "eps": 32.22,
   "expires": "2027-11-05",
   "in_rank": true,
   "name": "台達電",
   "period": "近四季",
-  "rank": 41
+  "rank": 42
  },
  "2316": {
   "add_close": 107.0,
@@ -161,12 +161,12 @@
   "add_period": "近四季",
   "add_rank": 98,
   "added": "2026-11-05",
-  "eps": 15.78,
+  "eps": 15.97,
   "expires": "2027-11-05",
   "in_rank": true,
   "name": "楠梓電",
   "period": "近四季",
-  "rank": 89
+  "rank": 87
  },
  "2317": {
   "add_close": 235.0,
@@ -174,12 +174,12 @@
   "add_period": "近四季",
   "add_rank": 86,
   "added": "2026-11-05",
-  "eps": 16.53,
+  "eps": 16.41,
   "expires": "2027-11-05",
   "in_rank": true,
   "name": "鴻海",
   "period": "近四季",
-  "rank": 86
+  "rank": 85
  },
  "2327": {
   "add_close": 404.5,
@@ -187,7 +187,7 @@
   "add_period": "近四季",
   "add_rank": 91,
   "added": "2026-11-05",
-  "eps": 17.56,
+  "eps": 17.46,
   "expires": "2027-11-05",
   "in_rank": true,
   "name": "國巨*",
@@ -200,12 +200,12 @@
   "add_period": "近四季",
   "add_rank": 8,
   "added": "2026-11-05",
-  "eps": 98.25,
+  "eps": 97.79,
   "expires": "2027-11-05",
   "in_rank": true,
   "name": "台積電",
   "period": "近四季",
-  "rank": 6
+  "rank": 5
  },
  "2344": {
   "add_close": 127.5,
@@ -213,7 +213,7 @@
   "add_period": "近四季",
   "add_rank": 83,
   "added": "2026-11-05",
-  "eps": 15.52,
+  "eps": 15.24,
   "expires": "2027-11-05",
   "in_rank": true,
   "name": "華邦電",
@@ -226,12 +226,12 @@
   "add_period": "近四季",
   "add_rank": 15,
   "added": "2026-11-05",
-  "eps": 73.05,
+  "eps": 80.31,
   "expires": "2027-11-05",
   "in_rank": true,
   "name": "智邦",
   "period": "近四季",
-  "rank": 16
+  "rank": 12
  },
  "2357": {
   "add_close": 867.0,
@@ -239,7 +239,7 @@
   "add_period": "近四季",
   "add_rank": 12,
   "added": "2026-11-05",
-  "eps": 83.3,
+  "eps": 82.97,
   "expires": "2027-11-05",
   "in_rank": true,
   "name": "華碩",
@@ -252,12 +252,12 @@
   "add_period": "近四季",
   "add_rank": 33,
   "added": "2026-11-05",
-  "eps": 40.57,
+  "eps": 39.87,
   "expires": "2027-11-05",
   "in_rank": true,
   "name": "致茂",
   "period": "近四季",
-  "rank": 32
+  "rank": 34
  },
  "2368": {
   "add_close": 868.0,
@@ -265,12 +265,12 @@
   "add_period": "近四季",
   "add_rank": 43,
   "added": "2026-11-05",
-  "eps": 33.35,
+  "eps": 31.53,
   "expires": "2027-11-05",
   "in_rank": true,
   "name": "金像電",
   "period": "近四季",
-  "rank": 40
+  "rank": 44
  },
  "2376": {
   "add_close": 313.0,
@@ -278,7 +278,7 @@
   "add_period": "近四季",
   "add_rank": 46,
   "added": "2026-11-05",
-  "eps": 34.93,
+  "eps": 34.86,
   "expires": "2027-11-05",
   "in_rank": true,
   "name": "技嘉",
@@ -304,7 +304,7 @@
   "add_period": "近四季",
   "add_rank": 44,
   "added": "2026-11-05",
-  "eps": 28.93,
+  "eps": 28.41,
   "expires": "2027-11-05",
   "in_rank": true,
   "name": "瑞昱",
@@ -317,12 +317,12 @@
   "add_period": "近四季",
   "add_rank": 57,
   "added": "2026-11-05",
-  "eps": 24.52,
+  "eps": 24.7,
   "expires": "2027-11-05",
   "in_rank": true,
   "name": "廣達",
   "period": "近四季",
-  "rank": 52
+  "rank": 51
  },
  "2383": {
   "add_close": 4100.0,
@@ -330,7 +330,7 @@
   "add_period": "近四季",
   "add_rank": 6,
   "added": "2026-11-05",
-  "eps": 93.34,
+  "eps": 91.82,
   "expires": "2027-11-05",
   "in_rank": true,
   "name": "台光電",
@@ -343,12 +343,12 @@
   "add_period": "近四季",
   "add_rank": 64,
   "added": "2026-11-05",
-  "eps": 19.75,
+  "eps": 20.33,
   "expires": "2027-11-05",
   "in_rank": true,
   "name": "研華",
   "period": "近四季",
-  "rank": 67
+  "rank": 64
  },
  "2404": {
   "add_close": 956.0,
@@ -356,12 +356,12 @@
   "add_period": "近四季",
   "add_rank": 14,
   "added": "2026-11-05",
-  "eps": 74.41,
+  "eps": 70.98,
   "expires": "2027-11-05",
   "in_rank": true,
   "name": "漢唐",
   "period": "近四季",
-  "rank": 15
+  "rank": 16
  },
  "2408": {
   "add_close": 360.0,
@@ -369,12 +369,12 @@
   "add_period": "近四季",
   "add_rank": 23,
   "added": "2026-11-05",
-  "eps": 50.69,
+  "eps": 48.53,
   "expires": "2027-11-05",
   "in_rank": true,
   "name": "南亞科",
   "period": "近四季",
-  "rank": 27
+  "rank": 28
  },
  "2428": {
   "add_close": 186.0,
@@ -382,9 +382,9 @@
   "add_period": "近四季",
   "add_rank": 100,
   "added": "2026-11-06",
-  "eps": 15.22,
+  "eps": 14.56,
   "expires": "2027-11-06",
-  "in_rank": false,
+  "in_rank": true,
   "name": "興勤",
   "period": "近四季",
   "rank": 98
@@ -395,7 +395,7 @@
   "add_period": "近四季",
   "add_rank": 19,
   "added": "2026-11-05",
-  "eps": 69.94,
+  "eps": 69.16,
   "expires": "2027-11-05",
   "in_rank": true,
   "name": "創見",
@@ -408,12 +408,12 @@
   "add_period": "近四季",
   "add_rank": 17,
   "added": "2026-11-05",
-  "eps": 62.17,
+  "eps": 59.37,
   "expires": "2027-11-05",
   "in_rank": true,
   "name": "聯發科",
   "period": "近四季",
-  "rank": 19
+  "rank": 20
  },
  "2474": {
   "add_close": 186.5,
@@ -460,12 +460,12 @@
   "add_period": "近四季",
   "add_rank": 48,
   "added": "2026-11-05",
-  "eps": 36.7,
+  "eps": 37.2,
   "expires": "2027-11-05",
   "in_rank": true,
   "name": "長榮",
   "period": "近四季",
-  "rank": 37
+  "rank": 36
  },
  "2615": {
   "add_close": 113.0,
@@ -473,12 +473,12 @@
   "add_period": "近四季",
   "add_rank": 94,
   "added": "2026-11-05",
-  "eps": 18.17,
+  "eps": 18.26,
   "expires": "2027-11-05",
   "in_rank": true,
   "name": "萬海",
   "period": "近四季",
-  "rank": 77
+  "rank": 76
  },
  "2707": {
   "add_close": 174.5,
@@ -491,7 +491,7 @@
   "in_rank": true,
   "name": "晶華",
   "period": "近四季",
-  "rank": 99
+  "rank": 97
  },
  "2727": {
   "add_close": 243.0,
@@ -504,7 +504,7 @@
   "in_rank": true,
   "name": "王品",
   "period": "近四季",
-  "rank": 76
+  "rank": 75
  },
  "2731": {
   "add_close": 138.0,
@@ -538,12 +538,12 @@
   "add_period": "近四季",
   "add_rank": 84,
   "added": "2026-11-05",
-  "eps": 21.82,
+  "eps": 21.52,
   "expires": "2027-11-05",
   "in_rank": true,
   "name": "新產",
   "period": "近四季",
-  "rank": 62
+  "rank": 61
  },
  "2915": {
   "add_close": 56.6,
@@ -564,7 +564,7 @@
   "add_period": "近四季",
   "add_rank": 11,
   "added": "2026-11-05",
-  "eps": 71.17,
+  "eps": 70.46,
   "expires": "2027-11-05",
   "in_rank": true,
   "name": "晶豪科",
@@ -577,7 +577,7 @@
   "add_period": "近四季",
   "add_rank": 3,
   "added": "2026-11-05",
-  "eps": 173.5,
+  "eps": 175.96,
   "expires": "2027-11-05",
   "in_rank": true,
   "name": "大立光",
@@ -590,12 +590,12 @@
   "add_period": "近四季",
   "add_rank": 10,
   "added": "2026-11-05",
-  "eps": 90.45,
+  "eps": 88.03,
   "expires": "2027-11-05",
   "in_rank": true,
   "name": "奇鋐",
   "period": "近四季",
-  "rank": 9
+  "rank": 10
  },
  "3023": {
   "add_close": 258.5,
@@ -629,7 +629,7 @@
   "add_period": "近四季",
   "add_rank": 40,
   "added": "2026-11-05",
-  "eps": 32.48,
+  "eps": 31.65,
   "expires": "2027-11-05",
   "in_rank": true,
   "name": "聯詠",
@@ -642,7 +642,7 @@
   "add_period": "近四季",
   "add_rank": 65,
   "added": "2026-11-05",
-  "eps": 23.19,
+  "eps": 22.76,
   "expires": "2027-11-05",
   "in_rank": true,
   "name": "文曄",
@@ -655,7 +655,7 @@
   "add_period": "近四季",
   "add_rank": 66,
   "added": "2026-11-05",
-  "eps": 19.32,
+  "eps": 19.12,
   "expires": "2027-11-05",
   "in_rank": true,
   "name": "欣興",
@@ -668,12 +668,12 @@
   "add_period": "近四季",
   "add_rank": 55,
   "added": "2026-11-05",
-  "eps": 29.66,
+  "eps": 32.62,
   "expires": "2027-11-05",
   "in_rank": true,
   "name": "健鼎",
   "period": "近四季",
-  "rank": 46
+  "rank": 40
  },
  "3130": {
   "add_close": 204.0,
@@ -681,12 +681,12 @@
   "add_period": "近四季",
   "add_rank": 75,
   "added": "2026-11-05",
-  "eps": 17.36,
+  "eps": 17.61,
   "expires": "2027-11-05",
   "in_rank": true,
   "name": "一零四",
   "period": "近四季",
-  "rank": 83
+  "rank": 80
  },
  "3135": {
   "add_close": 122.0,
@@ -694,7 +694,7 @@
   "add_period": "近四季",
   "add_rank": 56,
   "added": "2026-11-05",
-  "eps": 31.33,
+  "eps": 30.72,
   "expires": "2027-11-05",
   "in_rank": true,
   "name": "凌航",
@@ -707,7 +707,7 @@
   "add_period": "近四季",
   "add_rank": 99,
   "added": "2026-11-05",
-  "eps": 21.71,
+  "eps": 21.23,
   "expires": "2027-11-05",
   "in_rank": true,
   "name": "大量",
@@ -720,12 +720,12 @@
   "add_period": "近四季",
   "add_rank": 95,
   "added": "2026-11-12",
-  "eps": 14.87,
+  "eps": 14.55,
   "expires": "2027-11-12",
   "in_rank": true,
   "name": "緯創",
   "period": "近四季",
-  "rank": 97
+  "rank": 99
  },
  "3356": {
   "add_close": 66.9,
@@ -735,7 +735,7 @@
   "added": "2026-11-13",
   "eps": 14.55,
   "expires": "2027-11-13",
-  "in_rank": true,
+  "in_rank": false,
   "name": "奇偶",
   "period": "近四季",
   "rank": 100
@@ -746,7 +746,7 @@
   "add_period": "近四季",
   "add_rank": 35,
   "added": "2026-11-05",
-  "eps": 34.11,
+  "eps": 33.81,
   "expires": "2027-11-05",
   "in_rank": true,
   "name": "玉晶光",
@@ -759,7 +759,7 @@
   "add_period": "近四季",
   "add_rank": 62,
   "added": "2026-11-05",
-  "eps": 20.51,
+  "eps": 20.3,
   "expires": "2027-11-05",
   "in_rank": true,
   "name": "京鼎",
@@ -772,12 +772,12 @@
   "add_period": "近四季",
   "add_rank": 25,
   "added": "2026-11-05",
-  "eps": 49.5,
+  "eps": 51.86,
   "expires": "2027-11-05",
   "in_rank": true,
   "name": "創意",
   "period": "近四季",
-  "rank": 28
+  "rank": 27
  },
  "3515": {
   "add_close": 215.5,
@@ -785,12 +785,12 @@
   "add_period": "近四季",
   "add_rank": 73,
   "added": "2026-11-05",
-  "eps": 17.66,
+  "eps": 18.12,
   "expires": "2027-11-05",
   "in_rank": true,
   "name": "華擎",
   "period": "近四季",
-  "rank": 80
+  "rank": 77
  },
  "3533": {
   "add_close": 1660.0,
@@ -798,7 +798,7 @@
   "add_period": "近四季",
   "add_rank": 9,
   "added": "2026-11-05",
-  "eps": 78.46,
+  "eps": 77.69,
   "expires": "2027-11-05",
   "in_rank": true,
   "name": "嘉澤",
@@ -811,12 +811,12 @@
   "add_period": "近四季",
   "add_rank": 68,
   "added": "2026-11-05",
-  "eps": 18.65,
+  "eps": 17.73,
   "expires": "2027-11-05",
   "in_rank": true,
   "name": "牧德",
   "period": "近四季",
-  "rank": 74
+  "rank": 79
  },
  "3583": {
   "add_close": 465.0,
@@ -824,12 +824,12 @@
   "add_period": "近四季",
   "add_rank": 77,
   "added": "2026-11-05",
-  "eps": 17.99,
+  "eps": 17.34,
   "expires": "2027-11-05",
   "in_rank": true,
   "name": "辛耘",
   "period": "近四季",
-  "rank": 78
+  "rank": 82
  },
  "3592": {
   "add_close": 222.5,
@@ -837,12 +837,12 @@
   "add_period": "近四季",
   "add_rank": 76,
   "added": "2026-11-05",
-  "eps": 16.61,
+  "eps": 16.39,
   "expires": "2027-11-05",
   "in_rank": true,
   "name": "瑞鼎",
   "period": "近四季",
-  "rank": 85
+  "rank": 86
  },
  "3617": {
   "add_close": 222.5,
@@ -850,7 +850,7 @@
   "add_period": "近四季",
   "add_rank": 59,
   "added": "2026-11-05",
-  "eps": 21.91,
+  "eps": 21.76,
   "expires": "2027-11-05",
   "in_rank": true,
   "name": "碩天",
@@ -863,12 +863,12 @@
   "add_period": "近四季",
   "add_rank": 27,
   "added": "2026-11-05",
-  "eps": 54.59,
+  "eps": 51.91,
   "expires": "2027-11-05",
   "in_rank": true,
   "name": "健策",
   "period": "近四季",
-  "rank": 23
+  "rank": 26
  },
  "3661": {
   "add_close": 2960.0,
@@ -876,12 +876,12 @@
   "add_period": "近四季",
   "add_rank": 13,
   "added": "2026-11-05",
-  "eps": 90.34,
+  "eps": 88.16,
   "expires": "2027-11-05",
   "in_rank": true,
   "name": "世芯-KY",
   "period": "近四季",
-  "rank": 10
+  "rank": 9
  },
  "3665": {
   "add_close": 1470.0,
@@ -889,12 +889,12 @@
   "add_period": "近四季",
   "add_rank": 20,
   "added": "2026-11-05",
-  "eps": 61.56,
+  "eps": 61.78,
   "expires": "2027-11-05",
   "in_rank": true,
   "name": "貿聯-KY",
   "period": "近四季",
-  "rank": 20
+  "rank": 19
  },
  "3702": {
   "add_close": 86.9,
@@ -902,12 +902,12 @@
   "add_period": "近四季",
   "add_rank": 88,
   "added": "2026-11-12",
-  "eps": 15.64,
+  "eps": 15.58,
   "expires": "2027-11-12",
   "in_rank": true,
   "name": "大聯大",
   "period": "近四季",
-  "rank": 92
+  "rank": 91
  },
  "3708": {
   "add_close": 91.0,
@@ -915,7 +915,7 @@
   "add_period": "近四季",
   "add_rank": 29,
   "added": "2026-11-05",
-  "eps": 40.42,
+  "eps": 40.05,
   "expires": "2027-11-05",
   "in_rank": true,
   "name": "上緯投控",
@@ -928,12 +928,12 @@
   "add_period": "近四季",
   "add_rank": 96,
   "added": "2026-11-09",
-  "eps": 17.42,
+  "eps": 17.07,
   "expires": "2027-11-09",
   "in_rank": true,
   "name": "日月光投控",
   "period": "近四季",
-  "rank": 82
+  "rank": 83
  },
  "4441": {
   "add_close": 166.5,
@@ -946,7 +946,7 @@
   "in_rank": true,
   "name": "振大環球",
   "period": "近四季",
-  "rank": 69
+  "rank": 68
  },
  "4583": {
   "add_close": 340.0,
@@ -954,9 +954,9 @@
   "add_period": "近四季",
   "add_rank": 94,
   "added": "2026-11-09",
-  "eps": 14.48,
+  "eps": 14.55,
   "expires": "2027-11-09",
-  "in_rank": false,
+  "in_rank": true,
   "name": "台灣精銳",
   "period": "近四季",
   "rank": 100
@@ -980,12 +980,12 @@
   "add_period": "近四季",
   "add_rank": 54,
   "added": "2026-11-05",
-  "eps": 23.91,
+  "eps": 23.99,
   "expires": "2027-11-05",
   "in_rank": true,
   "name": "南寶",
   "period": "近四季",
-  "rank": 54
+  "rank": 53
  },
  "4771": {
   "add_close": 202.5,
@@ -993,12 +993,12 @@
   "add_period": "近四季",
   "add_rank": 87,
   "added": "2026-11-05",
-  "eps": 16.18,
+  "eps": 15.86,
   "expires": "2027-11-05",
   "in_rank": true,
   "name": "望隼",
   "period": "近四季",
-  "rank": 88
+  "rank": 89
  },
  "4967": {
   "add_close": 261.5,
@@ -1006,7 +1006,7 @@
   "add_period": "近四季",
   "add_rank": 7,
   "added": "2026-11-05",
-  "eps": 92.77,
+  "eps": 91.53,
   "expires": "2027-11-05",
   "in_rank": true,
   "name": "十銓",
@@ -1019,12 +1019,12 @@
   "add_period": "近四季",
   "add_rank": 5,
   "added": "2026-11-05",
-  "eps": 98.97,
+  "eps": 94.26,
   "expires": "2027-11-05",
   "in_rank": true,
   "name": "祥碩",
   "period": "近四季",
-  "rank": 5
+  "rank": 6
  },
  "5284": {
   "add_close": 211.0,
@@ -1032,12 +1032,12 @@
   "add_period": "近四季",
   "add_rank": 80,
   "added": "2026-11-05",
-  "eps": 16.24,
+  "eps": 15.86,
   "expires": "2027-11-05",
   "in_rank": true,
   "name": "jpp-KY",
   "period": "近四季",
-  "rank": 87
+  "rank": 90
  },
  "5288": {
   "add_close": 171.0,
@@ -1045,12 +1045,12 @@
   "add_period": "近四季",
   "add_rank": 81,
   "added": "2026-11-05",
-  "eps": 15.7,
+  "eps": 15.41,
   "expires": "2027-11-05",
   "in_rank": true,
   "name": "豐祥-KY",
   "period": "近四季",
-  "rank": 90
+  "rank": 92
  },
  "5434": {
   "add_close": 484.0,
@@ -1058,12 +1058,12 @@
   "add_period": "近四季",
   "add_rank": 42,
   "added": "2026-11-05",
-  "eps": 31.42,
+  "eps": 30.2,
   "expires": "2027-11-05",
   "in_rank": true,
   "name": "崇越",
   "period": "近四季",
-  "rank": 44
+  "rank": 46
  },
  "6139": {
   "add_close": 567.0,
@@ -1071,12 +1071,12 @@
   "add_period": "近四季",
   "add_rank": 24,
   "added": "2026-11-05",
-  "eps": 54.37,
+  "eps": 53.9,
   "expires": "2027-11-05",
   "in_rank": true,
   "name": "亞翔",
   "period": "近四季",
-  "rank": 24
+  "rank": 22
  },
  "6196": {
   "add_close": 437.0,
@@ -1084,7 +1084,7 @@
   "add_period": "近四季",
   "add_rank": 58,
   "added": "2026-11-05",
-  "eps": 21.98,
+  "eps": 21.82,
   "expires": "2027-11-05",
   "in_rank": true,
   "name": "帆宣",
@@ -1110,7 +1110,7 @@
   "add_period": "近四季",
   "add_rank": 47,
   "added": "2026-11-05",
-  "eps": 26.22,
+  "eps": 27.04,
   "expires": "2027-11-05",
   "in_rank": true,
   "name": "旭隼",
@@ -1123,12 +1123,12 @@
   "add_period": "近四季",
   "add_rank": 51,
   "added": "2026-11-05",
-  "eps": 24.84,
+  "eps": 24.26,
   "expires": "2027-11-05",
   "in_rank": true,
   "name": "樺漢",
   "period": "近四季",
-  "rank": 51
+  "rank": 52
  },
  "6442": {
   "add_close": 1070.0,
@@ -1136,7 +1136,7 @@
   "add_period": "近四季",
   "add_rank": 37,
   "added": "2026-11-05",
-  "eps": 42.95,
+  "eps": 43.38,
   "expires": "2027-11-05",
   "in_rank": true,
   "name": "光聖",
@@ -1149,12 +1149,12 @@
   "add_period": "近四季",
   "add_rank": 61,
   "added": "2026-11-05",
-  "eps": 21.91,
+  "eps": 21.33,
   "expires": "2027-11-05",
   "in_rank": true,
   "name": "藥華藥",
   "period": "近四季",
-  "rank": 61
+  "rank": 62
  },
  "6491": {
   "add_close": 399.5,
@@ -1162,12 +1162,12 @@
   "add_period": "近四季",
   "add_rank": 52,
   "added": "2026-11-05",
-  "eps": 25.45,
+  "eps": 25.35,
   "expires": "2027-11-05",
   "in_rank": true,
   "name": "晶碩",
   "period": "近四季",
-  "rank": 50
+  "rank": 49
  },
  "6515": {
   "add_close": 3620.0,
@@ -1175,12 +1175,12 @@
   "add_period": "近四季",
   "add_rank": 16,
   "added": "2026-11-05",
-  "eps": 79.17,
+  "eps": 77.58,
   "expires": "2027-11-05",
   "in_rank": true,
   "name": "穎崴",
   "period": "近四季",
-  "rank": 12
+  "rank": 14
  },
  "6526": {
   "add_close": 661.0,
@@ -1188,12 +1188,12 @@
   "add_period": "近四季",
   "add_rank": 71,
   "added": "2026-11-05",
-  "eps": 19.18,
+  "eps": 19.1,
   "expires": "2027-11-05",
   "in_rank": true,
   "name": "達發",
   "period": "近四季",
-  "rank": 71
+  "rank": 72
  },
  "6531": {
   "add_close": 648.0,
@@ -1201,12 +1201,12 @@
   "add_period": "近四季",
   "add_rank": 74,
   "added": "2026-11-05",
-  "eps": 20.21,
+  "eps": 19.51,
   "expires": "2027-11-05",
   "in_rank": true,
   "name": "愛普*",
   "period": "近四季",
-  "rank": 66
+  "rank": 67
  },
  "6605": {
   "add_close": 131.5,
@@ -1214,7 +1214,7 @@
   "add_period": "近四季",
   "add_rank": 79,
   "added": "2026-11-05",
-  "eps": 16.94,
+  "eps": 17.01,
   "expires": "2027-11-05",
   "in_rank": true,
   "name": "帝寶",
@@ -1227,7 +1227,7 @@
   "add_period": "近四季",
   "add_rank": 1,
   "added": "2026-11-05",
-  "eps": 113.33,
+  "eps": 111.82,
   "expires": "2027-11-05",
   "in_rank": true,
   "name": "緯穎",
@@ -1240,12 +1240,12 @@
   "add_period": "近四季",
   "add_rank": 49,
   "added": "2026-11-05",
-  "eps": 25.67,
+  "eps": 25.35,
   "expires": "2027-11-05",
   "in_rank": true,
   "name": "復盛應用",
   "period": "近四季",
-  "rank": 49
+  "rank": 50
  },
  "6691": {
   "add_close": 583.0,
@@ -1253,12 +1253,12 @@
   "add_period": "近四季",
   "add_rank": 38,
   "added": "2026-11-05",
-  "eps": 38.01,
+  "eps": 36.91,
   "expires": "2027-11-05",
   "in_rank": true,
   "name": "洋基工程",
   "period": "近四季",
-  "rank": 36
+  "rank": 37
  },
  "6781": {
   "add_close": 763.0,
@@ -1266,7 +1266,7 @@
   "add_period": "近四季",
   "add_rank": 28,
   "added": "2026-11-05",
-  "eps": 45.42,
+  "eps": 43.86,
   "expires": "2027-11-05",
   "in_rank": true,
   "name": "AES-KY",
@@ -1279,12 +1279,12 @@
   "add_period": "近四季",
   "add_rank": 67,
   "added": "2026-11-05",
-  "eps": 18.75,
+  "eps": 19.35,
   "expires": "2027-11-05",
   "in_rank": true,
   "name": "視陽",
   "period": "近四季",
-  "rank": 72
+  "rank": 69
  },
  "6805": {
   "add_close": 1875.0,
@@ -1292,12 +1292,12 @@
   "add_period": "近四季",
   "add_rank": 26,
   "added": "2026-11-05",
-  "eps": 54.84,
+  "eps": 52.81,
   "expires": "2027-11-05",
   "in_rank": true,
   "name": "富世達",
   "period": "近四季",
-  "rank": 22
+  "rank": 24
  },
  "6933": {
   "add_close": 360.0,
@@ -1305,12 +1305,12 @@
   "add_period": "近四季",
   "add_rank": 93,
   "added": "2026-11-11",
-  "eps": 14.89,
+  "eps": 14.98,
   "expires": "2027-11-11",
   "in_rank": true,
   "name": "AMAX-KY",
   "period": "近四季",
-  "rank": 96
+  "rank": 94
  },
  "6944": {
   "add_close": 670.0,
@@ -1318,12 +1318,12 @@
   "add_period": "近四季",
   "add_rank": 31,
   "added": "2026-11-05",
-  "eps": 32.84,
+  "eps": 32.49,
   "expires": "2027-11-05",
   "in_rank": true,
   "name": "兆聯實業",
   "period": "近四季",
-  "rank": 42
+  "rank": 41
  },
  "7610": {
   "add_close": 1155.0,
@@ -1331,12 +1331,12 @@
   "add_period": "近四季",
   "add_rank": 36,
   "added": "2026-11-05",
-  "eps": 53.0,
+  "eps": 52.35,
   "expires": "2027-11-05",
   "in_rank": true,
   "name": "聯友金屬-創",
   "period": "近四季",
-  "rank": 26
+  "rank": 25
  },
  "7711": {
   "add_close": 627.0,
@@ -1344,12 +1344,12 @@
   "add_period": "近四季",
   "add_rank": 32,
   "added": "2026-11-05",
-  "eps": 39.94,
+  "eps": 41.64,
   "expires": "2027-11-05",
   "in_rank": true,
   "name": "永擎",
   "period": "近四季",
-  "rank": 34
+  "rank": 31
  },
  "7749": {
   "add_close": 277.5,
@@ -1359,7 +1359,7 @@
   "added": "2026-11-05",
   "eps": 14.78,
   "expires": "2027-11-05",
-  "in_rank": true,
+  "in_rank": false,
   "name": "意騰-KY",
   "period": "近四季",
   "rank": 98
@@ -1370,12 +1370,12 @@
   "add_period": "近四季",
   "add_rank": 18,
   "added": "2026-11-05",
-  "eps": 76.51,
+  "eps": 74.02,
   "expires": "2027-11-05",
   "in_rank": true,
   "name": "新代",
   "period": "近四季",
-  "rank": 14
+  "rank": 15
  },
  "7769": {
   "add_close": 3980.0,
@@ -1383,7 +1383,7 @@
   "add_period": "近四季",
   "add_rank": 4,
   "added": "2026-11-05",
-  "eps": 114.09,
+  "eps": 112.96,
   "expires": "2027-11-05",
   "in_rank": true,
   "name": "鴻勁",
@@ -1396,12 +1396,12 @@
   "add_period": "近四季",
   "add_rank": 60,
   "added": "2026-11-05",
-  "eps": 20.66,
+  "eps": 19.88,
   "expires": "2027-11-05",
   "in_rank": true,
   "name": "倍利科",
   "period": "近四季",
-  "rank": 64
+  "rank": 66
  },
  "8016": {
   "add_close": 254.0,
@@ -1409,7 +1409,7 @@
   "add_period": "近四季",
   "add_rank": 63,
   "added": "2026-11-05",
-  "eps": 23.41,
+  "eps": 22.86,
   "expires": "2027-11-05",
   "in_rank": true,
   "name": "矽創",
@@ -1422,12 +1422,12 @@
   "add_period": "近四季",
   "add_rank": 69,
   "added": "2026-11-05",
-  "eps": 19.52,
+  "eps": 19.11,
   "expires": "2027-11-05",
   "in_rank": true,
   "name": "致新",
   "period": "近四季",
-  "rank": 68
+  "rank": 71
  },
  "8112": {
   "add_close": 83.4,
@@ -1435,12 +1435,12 @@
   "add_period": "近四季",
   "add_rank": 99,
   "added": "2026-11-11",
-  "eps": 18.64,
+  "eps": 18.56,
   "expires": "2027-11-11",
   "in_rank": true,
   "name": "至上",
   "period": "近四季",
-  "rank": 75
+  "rank": 74
  },
  "8210": {
   "add_close": 596.0,
@@ -1448,7 +1448,7 @@
   "add_period": "近四季",
   "add_rank": 34,
   "added": "2026-11-05",
-  "eps": 38.16,
+  "eps": 37.69,
   "expires": "2027-11-05",
   "in_rank": true,
   "name": "勤誠",
@@ -1461,12 +1461,12 @@
   "add_period": "近四季",
   "add_rank": 21,
   "added": "2026-11-05",
-  "eps": 53.93,
+  "eps": 53.37,
   "expires": "2027-11-05",
   "in_rank": true,
   "name": "宇瞻",
   "period": "近四季",
-  "rank": 25
+  "rank": 23
  },
  "8464": {
   "add_close": 368.5,
@@ -1474,7 +1474,7 @@
   "add_period": "近四季",
   "add_rank": 53,
   "added": "2026-11-05",
-  "eps": 23.44,
+  "eps": 22.93,
   "expires": "2027-11-05",
   "in_rank": true,
   "name": "億豐",
@@ -1500,11 +1500,11 @@
   "add_period": "近四季",
   "add_rank": 92,
   "added": "2026-11-05",
-  "eps": 17.74,
+  "eps": 17.96,
   "expires": "2027-11-05",
   "in_rank": true,
   "name": "高力",
   "period": "近四季",
-  "rank": 79
+  "rank": 78
  }
 }
