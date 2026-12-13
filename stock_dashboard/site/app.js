@@ -1021,10 +1021,51 @@
     </section>`;
   }
 
+  // ---------------------------------------------------------------- 瀏覽紀錄
+  // 每次換頁送一筆到瀏覽紀錄 API(Cloudflare Worker);IP 與地區由伺服器端判斷。
+  // vlog.json 沒有設定 endpoint、單檔報告、或本機已設定「不列入統計」時完全不送。
+  const VLOG = {
+    ep: null,
+    optout: () => store.get("vlog_optout", false),
+    ready: window.__DASHBOARD__ ? Promise.resolve(null)
+      : fetch("vlog.json", { cache: "no-cache" }).then((r) => (r.ok ? r.json() : {})).catch(() => ({}))
+        .then((c) => (VLOG.ep = (c && c.endpoint ? String(c.endpoint).replace(/\/+$/, "") : null))),
+  };
+  function track(page) {
+    VLOG.ready.then((ep) => {
+      if (!ep || VLOG.optout()) return;
+      let vid = store.get("vlog_vid", null);
+      if (!vid) { vid = Math.random().toString(36).slice(2, 10) + Date.now().toString(36); store.set("vlog_vid", vid); }
+      const body = JSON.stringify({ p: page, v: vid, r: document.referrer || "", l: navigator.language || "",
+        s: `${screen.width}x${screen.height}` });
+      // text/plain 屬於「簡單請求」,不需 CORS 預檢;keepalive 讓關頁前的最後一筆也送得出去
+      fetch(ep + "/hit", { method: "POST", body, keepalive: true, mode: "cors", credentials: "omit",
+        headers: { "Content-Type": "text/plain;charset=UTF-8" } }).catch(() => {});
+      const note = document.getElementById("privacyNote");
+      if (note) note.hidden = false;
+    });
+  }
+  window.TWS = { esc, fmt, int, store, VLOG, app: $app };
+
+  function viewAdmin() {
+    document.title = "瀏覽紀錄 ・ 台股戰情室";
+    $app.innerHTML = `<p class="muted">載入管理介面…</p>`;
+    if (window.TWSAdmin) return window.TWSAdmin.render();
+    const sc = document.createElement("script");
+    sc.src = "admin.js?v=" + (D.generated_at || "").replace(/\D/g, "");
+    sc.onload = () => window.TWSAdmin && location.hash === "#admin" && window.TWSAdmin.render();
+    sc.onerror = () => { $app.innerHTML = `<section class="panel"><p>管理介面載入失敗,請重新整理。</p></section>`; };
+    document.head.appendChild(sc);
+  }
+
   // ---------------------------------------------------------------- router
+  let lastTracked = null;
   function route() {
     destroyCharts();
     const h = (location.hash || "#overview").slice(1);
+    if (h === "admin") { document.querySelectorAll("#tabs a").forEach((a) => a.classList.remove("on")); viewAdmin(); window.scrollTo(0, 0); return; }
+    document.title = "台股戰情室";
+    if (h !== lastTracked) { lastTracked = h; track(h || "overview"); }
     let view = h, code = null;
     if (h.startsWith("stock")) { view = "stock"; code = h.split("-")[1] || store.get("lastStock", null); }
     const views = { overview: viewOverview, watchlist: viewWatchlist, stock: () => viewStock(code), radar: viewRadar, surge: viewAjiaPage, quality: viewQuality, portfolio: viewPortfolio, guide: viewGuide };

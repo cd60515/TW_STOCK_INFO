@@ -36,8 +36,21 @@
 | `ANTHROPIC_API_KEY` | Secret | 設定後「盤後重點」改由 Claude 撰寫分析師評論;未設定則使用規則式摘要 |
 | `ENABLE_PAGES` | Variable | 預設會用 GitHub Pages 架站(需 Settings → Pages → Source 選 GitHub Actions;私人 repo 需要 GitHub Pro),設為 `false` 可關閉 |
 | `DASHBOARD_URL` | Variable | 網站網址,會放在 email 裡 |
+| `CLOUDFLARE_API_TOKEN`、`VISITOR_ADMIN_PASSWORD` | Secret | 瀏覽紀錄(見下方) |
 
 **不想用 GitHub Pages?** `site/` 是純靜態網站,可以直接用 Zeabur、Netlify 或 Cloudflare Pages 部署 `stock_dashboard/site` 目錄;Actions 每次更新資料都會 commit,託管平台會自動重新部署。
+
+## 瀏覽紀錄(管理者專用)
+
+網站每次換頁會記錄瀏覽者的 **IP、國家/城市(依 IP 推估)、電信業者、裝置、瀏覽器、瀏覽頁面、來源網站**,存在 Cloudflare D1(免費方案),保存 180 天後自動刪除。管理頁在網站網址後加 `#admin`(不在選單上),需輸入管理密碼,登入 12 小時有效、同一 IP 錯 5 次鎖 15 分鐘。管理頁有 KPI(瀏覽、訪客、IP、國家數與前期比較)、每日趨勢、時段分布、地區/城市/電信/裝置/頁面/來源排行、可搜尋的明細表與 CSV 匯出,並可設定「這台裝置不列入統計」。
+
+一次性啟用:
+
+1. Cloudflare → My Profile → API Tokens → Create Token → 「Edit Cloudflare Workers」範本,再加 **Account ・ D1 ・ Edit** 權限。
+2. GitHub repo → Settings → Secrets and variables → Actions,新增 `CLOUDFLARE_API_TOKEN` 與 `VISITOR_ADMIN_PASSWORD`(至少 10 碼)。
+3. Actions → **瀏覽紀錄 部署** → Run workflow。會自動建立資料庫、部署 Worker、把 API 網址寫進 `site/vlog.json` 並重新發布網站。
+
+尚未啟用前網站不會送出任何紀錄。後端程式在 `visitor_log/`。
 
 ## 修改自選股
 

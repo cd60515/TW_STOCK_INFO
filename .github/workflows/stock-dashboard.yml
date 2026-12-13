@@ -18,6 +18,8 @@ on:
       - 'stock_dashboard/site/index.html'
       - 'stock_dashboard/site/app.js'
       - 'stock_dashboard/site/style.css'
+      - 'stock_dashboard/site/admin.js'
+      - 'stock_dashboard/site/vlog.json'
       - 'stock_dashboard/site/vendor/**'
       - '.github/workflows/stock-dashboard.yml'
   workflow_dispatch:

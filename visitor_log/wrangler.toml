@@ -1,0 +1,18 @@
+# 台股戰情室 瀏覽紀錄 API(Cloudflare Worker + D1,免費方案即可)
+# 部署:GitHub Actions「瀏覽紀錄 部署」會自動建立資料庫、填入 database_id、設定管理密碼。
+name = "tw-stock-visitor-log"
+main = "worker.js"
+compatibility_date = "2024-09-23"
+workers_dev = true
+
+[vars]
+ALLOWED_ORIGINS = "https://cd60515.github.io"
+RETENTION_DAYS = "180"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "tw-stock-visitor-log"
+database_id = "00000000-0000-0000-0000-000000000000"
+
+[triggers]
+crons = ["17 19 * * *"]  # 每天台北 03:17 清除超過保存期限的紀錄
