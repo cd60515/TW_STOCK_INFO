@@ -1,0 +1,120 @@
+name: 瀏覽紀錄 部署
+
+# 一次性部署(之後修改 visitor_log/ 也會自動重新部署):
+#   1. Cloudflare → My Profile → API Tokens → Create Token →「Edit Cloudflare Workers」範本,
+#      再加一條權限 Account ・ D1 ・ Edit。
+#   2. GitHub repo → Settings → Secrets and variables → Actions → New repository secret:
+#        CLOUDFLARE_API_TOKEN     上一步的 token
+#        VISITOR_ADMIN_PASSWORD   自訂的管理密碼(至少 10 碼),登入網站 #admin 用
+#   3. Actions → 瀏覽紀錄 部署 → Run workflow。
+# 完成後會把 API 網址寫進 stock_dashboard/site/vlog.json 並重新發布網站。
+# 要改管理密碼:更新 VISITOR_ADMIN_PASSWORD 後再執行一次本流程(舊的登入會全部失效)。
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'visitor_log/**'
+      - '.github/workflows/visitor-log-deploy.yml'
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: visitor-log-deploy
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+      ADMIN_PASSWORD: ${{ secrets.VISITOR_ADMIN_PASSWORD }}
+      WORKER: tw-stock-visitor-log
+      WRANGLER: npx --yes wrangler@4.40.0
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: 檢查設定
+        id: check
+        run: |
+          if [ -z "$CLOUDFLARE_API_TOKEN" ] || [ -z "$ADMIN_PASSWORD" ]; then
+            echo "::warning::尚未設定 CLOUDFLARE_API_TOKEN / VISITOR_ADMIN_PASSWORD,略過部署(設定方式見本檔開頭說明)"
+            echo "skip=1" >> "$GITHUB_OUTPUT"; exit 0
+          fi
+          if [ ${#ADMIN_PASSWORD} -lt 10 ]; then
+            echo "::error::VISITOR_ADMIN_PASSWORD 至少需要 10 個字元"; exit 1
+          fi
+
+      - uses: actions/setup-node@v4
+        if: steps.check.outputs.skip != '1'
+        with:
+          node-version: '20'
+
+      - name: Cloudflare 帳號與 workers.dev 子網域
+        if: steps.check.outputs.skip != '1'
+        id: cf
+        run: |
+          api() { curl -sS -H "Authorization: Bearer $CLOUDFLARE_API_TOKEN" -H "Content-Type: application/json" "$@"; }
+          ACC=$(api https://api.cloudflare.com/client/v4/accounts | jq -r '.result[0].id // empty')
+          if [ -z "$ACC" ]; then echo "::error::token 無法讀取 Cloudflare 帳號,請確認 token 權限"; exit 1; fi
+          echo "CLOUDFLARE_ACCOUNT_ID=$ACC" >> "$GITHUB_ENV"
+          SUB=$(api "https://api.cloudflare.com/client/v4/accounts/$ACC/workers/subdomain" | jq -r '.result.subdomain // empty')
+          if [ -z "$SUB" ]; then
+            SUB="twstock-$(head -c 4 /dev/urandom | od -An -tx1 | tr -d ' \n')"
+            api -X PUT "https://api.cloudflare.com/client/v4/accounts/$ACC/workers/subdomain" -d "{\"subdomain\":\"$SUB\"}" | jq -e '.success' >/dev/null \
+              || { echo "::error::無法建立 workers.dev 子網域"; exit 1; }
+          fi
+          echo "url=https://$WORKER.$SUB.workers.dev" >> "$GITHUB_OUTPUT"
+
+      - name: 建立 D1 資料庫與資料表
+        if: steps.check.outputs.skip != '1'
+        working-directory: visitor_log
+        run: |
+          DBID=$($WRANGLER d1 list --json | jq -r --arg n "$WORKER" '.[] | select(.name == $n) | .uuid' | head -1)
+          if [ -z "$DBID" ]; then
+            $WRANGLER d1 create "$WORKER"
+            DBID=$($WRANGLER d1 list --json | jq -r --arg n "$WORKER" '.[] | select(.name == $n) | .uuid' | head -1)
+          fi
+          test -n "$DBID"
+          sed -i "s/^database_id = .*/database_id = \"$DBID\"/" wrangler.toml
+          $WRANGLER d1 execute "$WORKER" --remote --file schema.sql --yes
+
+      - name: 部署 Worker 與設定管理密碼
+        if: steps.check.outputs.skip != '1'
+        working-directory: visitor_log
+        run: |
+          $WRANGLER deploy
+          printf '%s' "$ADMIN_PASSWORD" | $WRANGLER secret put ADMIN_PASSWORD
+
+      - name: 健康檢查
+        if: steps.check.outputs.skip != '1'
+        run: |
+          for i in 1 2 3 4 5 6; do
+            curl -fsS "${{ steps.cf.outputs.url }}/health" && exit 0
+            sleep 10
+          done
+          echo "::error::Worker 部署後無法連線"; exit 1
+
+      - name: 網站接上瀏覽紀錄 API 並重新發布
+        if: steps.check.outputs.skip != '1'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          printf '{"endpoint": "%s"}\n' "${{ steps.cf.outputs.url }}" > stock_dashboard/site/vlog.json
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add stock_dashboard/site/vlog.json
+          if ! git diff --cached --quiet; then
+            git commit -m "瀏覽紀錄 API 網址"
+            for i in 1 2 3 4; do
+              git pull --rebase origin main && git push origin HEAD:main && break
+              sleep $((i * 5))
+            done
+          fi
+          gh workflow run stock-dashboard.yml --ref main
+          echo "### 瀏覽紀錄已上線" >> "$GITHUB_STEP_SUMMARY"
+          echo "API:${{ steps.cf.outputs.url }}  ・ 網站重新發布後,到網站網址加上 #admin 登入。" >> "$GITHUB_STEP_SUMMARY"
