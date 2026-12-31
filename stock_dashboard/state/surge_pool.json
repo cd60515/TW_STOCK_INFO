@@ -645,6 +645,23 @@
   "peak": 63.43,
   "start": "2026-11-09"
  },
+ "6112": {
+  "add_close": 53.7,
+  "add_score": 55.0,
+  "add_status": "early",
+  "added": "2026-12-31",
+  "base": 48.9,
+  "end": "2026-12-31",
+  "expires": "2027-03-31",
+  "gap_bot": 49.2,
+  "gap_top": 50.5,
+  "last": "2026-12-31",
+  "last_close": 53.7,
+  "last_status": "early",
+  "name": "邁達特",
+  "peak": 53.7,
+  "start": "2026-12-31"
+ },
  "6152": {
   "add_close": 18.95,
   "add_score": 65.0,
